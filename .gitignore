@@ -1,0 +1,7 @@
+*.exe
+dist/
+build/
+__pycache__/
+*.spec
+shellycool_recent.json
+config.local.json
